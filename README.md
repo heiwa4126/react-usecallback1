@@ -24,3 +24,11 @@ memo になってるコンポーネントに
 props で関数オブジェクトを渡してるとき
 その渡す関数オブジェクトを useCallback にしとかないと
 memo が効かなくなるよ、ということ。
+
+## 実行
+
+```sh
+vp i
+vp dev
+vp build && vp preview
+```
