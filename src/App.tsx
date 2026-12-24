@@ -13,9 +13,7 @@ import AppSelector from "./components/AppSelector";
 
 function App() {
   console.log("App render");
-  return (
-    <AppSelector apps={[Bpp1, Bpp2, Bpp3, App1, App2, App3, App4, App5]} />
-  );
+  return <AppSelector apps={[Bpp1, Bpp2, Bpp3, App1, App2, App3, App4, App5]} />;
 }
 
 export default App;

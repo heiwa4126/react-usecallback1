@@ -1,14 +1,14 @@
 # react-usecallback1
 
-useCallbackを使うサンプル。
+useCallback を使うサンプル。
 
 [React useCallback Hook](https://www.w3schools.com/react/react_usecallback.asp)
 にあったやつ。
-countの+を押すと、Todosまで再レンダリングされてしまう。
+count の+を押すと、Todos まで再レンダリングされてしまう。
 
-App2が望ましい実装。
+App2 が望ましい実装。
 
-- useCallbackしてないインライン関数
+- useCallback してないインライン関数
 - function
 - 無名関数
 
@@ -16,12 +16,11 @@ App2が望ましい実装。
 
 さらに
 [意味のない useCallback とその理由と解消法 - Qiita](https://qiita.com/jonakp/items/0db6fb9e75edcec875b2)
-のサンプル追加。Bpp3参照。
-
+のサンプル追加。Bpp3 参照。
 
 ## 要は
 
-memoになってるコンポーネントに
-propsで関数オブジェクトを渡してるとき
-その渡す関数オブジェクトをuseCallbackにしとかないと
-memoが効かなくなるよ、ということ。
+memo になってるコンポーネントに
+props で関数オブジェクトを渡してるとき
+その渡す関数オブジェクトを useCallback にしとかないと
+memo が効かなくなるよ、ということ。

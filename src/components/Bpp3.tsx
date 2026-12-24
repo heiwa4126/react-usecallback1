@@ -5,7 +5,7 @@ const Bpp3 = () => {
   const [input, setInput] = useState("");
   const onChange = useCallback(
     (e: React.ChangeEvent<HTMLInputElement>) => setInput(e.target.value),
-    []
+    [],
   );
 
   return (
@@ -16,9 +16,7 @@ const Bpp3 = () => {
   );
 };
 
-const InputWithLabel = (prop: {
-  onChange: (e: React.ChangeEvent<HTMLInputElement>) => void;
-}) => {
+const InputWithLabel = (prop: { onChange: (e: React.ChangeEvent<HTMLInputElement>) => void }) => {
   const { onChange } = prop;
 
   console.log("!!!!rendering InputWithLabel!!!!");
@@ -33,8 +31,6 @@ const InputWithLabel = (prop: {
 
 const InputWithLabelMemo = memo(InputWithLabel);
 
-const Length = (props: { input: string }) => (
-  <div>length: {props.input.length}</div>
-);
+const Length = (props: { input: string }) => <div>length: {props.input.length}</div>;
 
 export default Bpp3;
