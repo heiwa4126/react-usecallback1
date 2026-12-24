@@ -1,4 +1,5 @@
 import { createElement, useState } from "react";
+import type { JSX } from "react";
 
 interface Props {
   apps: (() => JSX.Element)[];
